@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOLSAC - Protect What Matters. Sauna Without Sacrifice.</title>
-    <meta name="description" content="BOLSAC cooling briefs protect your fertility during sauna sessions. Science-backed scrotal cooling so you get all the health benefits of sauna without compromising your swimmers.">
+    <title>BOLSAC - Sauna Without Sacrifice</title>
+    <meta name="description" content="BOLSAC scrotal cooling system protects your fertility during sauna sessions. Get all the health benefits of heat therapy without the reproductive cost.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -43,7 +43,7 @@
             top: 0;
             width: 100%;
             z-index: 1000;
-            background: rgba(10,10,10,0.9);
+            background: rgba(10,10,10,0.92);
             backdrop-filter: blur(24px);
             -webkit-backdrop-filter: blur(24px);
             border-bottom: 1px solid var(--dark-border);
@@ -136,7 +136,6 @@
             transform: scale(1);
         }
 
-        /* Mobile menu button */
         .mobile-menu-btn {
             display: none;
             background: none;
@@ -145,6 +144,12 @@
             font-size: 1.5rem;
             cursor: pointer;
             padding: 0.25rem;
+        }
+
+        .mobile-nav-group {
+            display: none;
+            align-items: center;
+            gap: 1rem;
         }
 
         /* ── HERO ── */
@@ -178,10 +183,7 @@
             width: 100%;
         }
 
-        .hero-text {
-            position: relative;
-            z-index: 1;
-        }
+        .hero-text { position: relative; z-index: 1; }
 
         .hero-badge {
             display: inline-flex;
@@ -294,28 +296,36 @@
             filter: drop-shadow(0 20px 60px rgba(59,130,246,0.12));
         }
 
-        .hero-stats {
-            display: flex;
-            gap: 3rem;
-            margin-top: 3rem;
-            padding-top: 2rem;
+        .hero-price {
+            margin-top: 2rem;
+            padding-top: 1.5rem;
             border-top: 1px solid var(--dark-border);
         }
 
-        .hero-stat-value {
+        .hero-price-row {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        .hero-price-amount {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.75rem;
+            font-size: 2rem;
             font-weight: 700;
-            color: var(--white);
         }
 
-        .hero-stat-label {
-            font-size: 0.8rem;
+        .hero-price-label {
+            font-size: 0.9rem;
             color: var(--gray);
-            margin-top: 0.25rem;
         }
 
-        /* ── SECTION COMMON ── */
+        .hero-price-includes {
+            font-size: 0.85rem;
+            color: var(--gray-light);
+            margin-top: 0.35rem;
+        }
+
+        /* ── SECTIONS ── */
         section { padding: 7rem 2rem; }
 
         .section-inner {
@@ -347,137 +357,51 @@
             line-height: 1.7;
         }
 
-        /* ── THE PROBLEM ── */
-        .problem {
+        /* ── SAUNA BENEFITS (The Good) ── */
+        .benefits {
             background: var(--dark);
             border-top: 1px solid var(--dark-border);
             border-bottom: 1px solid var(--dark-border);
         }
 
-        .problem-grid {
+        .benefits-stats {
             display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-
-        .problem-card {
-            padding: 2.5rem;
-            border-radius: 16px;
-            border: 1px solid var(--dark-border);
-            background: var(--dark-card);
-        }
-
-        .problem-card.good { border-color: rgba(34,197,94,0.2); }
-        .problem-card.bad { border-color: rgba(239,68,68,0.2); }
-
-        .problem-card-header {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .problem-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.1rem;
-            font-weight: 700;
-        }
-
-        .good .problem-icon { background: rgba(34,197,94,0.1); color: var(--green); }
-        .bad .problem-icon { background: rgba(239,68,68,0.1); color: var(--red); }
-
-        .problem-card h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.25rem;
-            font-weight: 600;
-        }
-
-        .problem-card ul {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-        }
-
-        .problem-card li {
-            display: flex;
-            gap: 0.6rem;
-            font-size: 0.95rem;
-            color: var(--gray-light);
-            line-height: 1.5;
-        }
-
-        .problem-card.good li::before { content: '+'; color: var(--green); font-weight: 700; flex-shrink: 0; }
-        .problem-card.bad li::before { content: '!'; color: var(--red); font-weight: 700; flex-shrink: 0; }
-
-        /* ── SCIENCE ── */
-        .science-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 1.5rem;
             margin-top: 3rem;
         }
 
-        .science-card {
+        .benefit-card {
             background: var(--dark-card);
-            border: 1px solid var(--dark-border);
+            border: 1px solid rgba(34,197,94,0.15);
             border-radius: 16px;
             padding: 2rem;
-            transition: border-color 0.2s;
             text-align: center;
         }
 
-        .science-card:hover { border-color: rgba(59,130,246,0.3); }
-
-        .science-stat {
+        .benefit-stat {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 3rem;
+            font-size: 2.75rem;
             font-weight: 700;
-            margin-bottom: 0.5rem;
+            color: var(--green);
             line-height: 1;
+            margin-bottom: 0.5rem;
         }
 
-        .science-stat.red { color: var(--red); }
-        .science-stat.green { color: var(--green); }
-        .science-stat.blue { color: var(--blue-glow); }
-        .science-stat.orange { color: var(--orange); }
-        .science-stat.ice { color: var(--ice); }
-
-        .science-card h4 {
+        .benefit-card h4 {
             font-size: 0.95rem;
             font-weight: 600;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.4rem;
         }
 
-        .science-card p {
+        .benefit-card p {
             font-size: 0.8rem;
             color: var(--gray);
             line-height: 1.5;
         }
 
-        .science-source {
-            font-size: 0.7rem;
-            color: rgba(136,136,136,0.6);
-            margin-top: 0.75rem;
-            padding-top: 0.75rem;
-            border-top: 1px solid var(--dark-border);
-            font-style: italic;
-        }
-
-        /* ── HOW IT WORKS ── */
-        .how {
-            background: var(--dark);
-            border-top: 1px solid var(--dark-border);
-            border-bottom: 1px solid var(--dark-border);
-        }
-
-        .how-layout {
+        /* ── THE COST (The Bad) ── */
+        .cost-layout {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
@@ -485,19 +409,98 @@
             align-items: center;
         }
 
-        .how-steps {
+        .cost-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .cost-stat {
+            display: flex;
+            gap: 1.25rem;
+            align-items: flex-start;
+        }
+
+        .cost-stat-number {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--red);
+            flex-shrink: 0;
+            min-width: 80px;
+        }
+
+        .cost-stat h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+
+        .cost-stat p {
+            font-size: 0.85rem;
+            color: var(--gray);
+            line-height: 1.5;
+        }
+
+        .cost-callout {
+            background: var(--dark-card);
+            border: 1px solid rgba(239,68,68,0.2);
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: center;
+        }
+
+        .cost-callout-big {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--red);
+            line-height: 1;
+            margin-bottom: 0.75rem;
+        }
+
+        .cost-callout h3 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .cost-callout p {
+            color: var(--gray);
+            font-size: 0.9rem;
+            max-width: 320px;
+            margin: 0 auto;
+        }
+
+        /* ── SOLUTION ── */
+        .solution {
+            background: var(--dark);
+            border-top: 1px solid var(--dark-border);
+            border-bottom: 1px solid var(--dark-border);
+        }
+
+        .solution-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+            align-items: center;
+        }
+
+        .solution-steps {
             display: flex;
             flex-direction: column;
             gap: 2rem;
         }
 
-        .how-step {
+        .solution-step {
             display: flex;
             gap: 1.5rem;
             align-items: flex-start;
         }
 
-        .step-number-circle {
+        .step-num {
             flex-shrink: 0;
             width: 48px;
             height: 48px;
@@ -512,105 +515,47 @@
             color: var(--blue-glow);
         }
 
-        .how-step-content h3 {
+        .solution-step-content h3 {
             font-family: 'Space Grotesk', sans-serif;
             font-size: 1.15rem;
             font-weight: 600;
             margin-bottom: 0.4rem;
         }
 
-        .how-step-content p {
+        .solution-step-content p {
             font-size: 0.9rem;
             color: var(--gray-light);
             line-height: 1.6;
         }
 
-        .how-image {
+        .solution-image {
             display: flex;
             justify-content: center;
             align-items: center;
         }
 
-        .how-image img {
+        .solution-image img {
             max-width: 100%;
             max-height: 450px;
             object-fit: contain;
-            border-radius: 16px;
             filter: drop-shadow(0 12px 40px rgba(0,0,0,0.4));
         }
 
-        /* ── FEATURES ── */
-        .features-layout {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            margin-top: 3rem;
-            align-items: center;
-        }
-
-        .features-image {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .features-image img {
-            max-width: 100%;
-            max-height: 400px;
-            object-fit: contain;
-            filter: drop-shadow(0 12px 40px rgba(59,130,246,0.1));
-        }
-
-        .features-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.25rem;
-        }
-
-        .feature-card {
-            background: var(--dark-card);
-            border: 1px solid var(--dark-border);
-            border-radius: 12px;
-            padding: 1.5rem;
-            transition: border-color 0.2s;
-        }
-
-        .feature-card:hover { border-color: rgba(59,130,246,0.2); }
-
-        .feature-card h3 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.95rem;
-            font-weight: 600;
-            margin-bottom: 0.4rem;
-        }
-
-        .feature-card p {
-            font-size: 0.85rem;
-            color: var(--gray-light);
-            line-height: 1.5;
-        }
-
-        .feature-icon {
-            font-size: 1.25rem;
-            margin-bottom: 0.75rem;
-            display: block;
-        }
-
-        /* ── PRICING ── */
-        .pricing {
+        /* ── PRODUCTS ── */
+        .products {
             background: var(--dark);
             border-top: 1px solid var(--dark-border);
             border-bottom: 1px solid var(--dark-border);
         }
 
-        .pricing-grid {
+        .products-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 1.5rem;
             margin-top: 3rem;
         }
 
-        .price-card {
+        .product-card {
             background: var(--dark-card);
             border: 1px solid var(--dark-border);
             border-radius: 16px;
@@ -620,15 +565,15 @@
             transition: border-color 0.2s, transform 0.2s;
         }
 
-        .price-card:hover { transform: translateY(-4px); }
+        .product-card:hover { transform: translateY(-4px); }
 
-        .price-card.featured {
+        .product-card.featured {
             border-color: var(--blue);
             box-shadow: 0 0 80px rgba(59,130,246,0.08);
         }
 
-        .price-card.featured::before {
-            content: 'MOST POPULAR';
+        .product-card.featured::before {
+            content: 'BEST VALUE';
             position: absolute;
             top: -12px;
             left: 50%;
@@ -642,41 +587,41 @@
             border-radius: 100px;
         }
 
-        .price-card-image {
-            height: 120px;
+        .product-card-image {
+            height: 140px;
             display: flex;
             align-items: center;
             justify-content: center;
             margin-bottom: 1.5rem;
         }
 
-        .price-card-image img {
+        .product-card-image img {
             max-height: 100%;
             max-width: 100%;
             object-fit: contain;
         }
 
-        .price-card h3 {
+        .product-card h3 {
             font-family: 'Space Grotesk', sans-serif;
             font-size: 1.25rem;
             font-weight: 600;
-            margin-bottom: 0.5rem;
+            margin-bottom: 0.35rem;
         }
 
-        .price-card .subtitle {
+        .product-card .subtitle {
             font-size: 0.85rem;
             color: var(--gray);
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.25rem;
         }
 
-        .price {
+        .product-price {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 3rem;
+            font-size: 2.75rem;
             font-weight: 700;
             margin-bottom: 0.25rem;
         }
 
-        .price .currency {
+        .product-price .currency {
             font-size: 1.25rem;
             vertical-align: super;
             color: var(--gray-light);
@@ -685,19 +630,19 @@
         .price-note {
             font-size: 0.8rem;
             color: var(--gray);
-            margin-bottom: 2rem;
+            margin-bottom: 1.75rem;
         }
 
-        .price-features {
+        .product-features {
             list-style: none;
             text-align: left;
             display: flex;
             flex-direction: column;
-            gap: 0.6rem;
-            margin-bottom: 2rem;
+            gap: 0.5rem;
+            margin-bottom: 1.75rem;
         }
 
-        .price-features li {
+        .product-features li {
             font-size: 0.875rem;
             color: var(--gray-light);
             display: flex;
@@ -705,8 +650,8 @@
             align-items: flex-start;
         }
 
-        .price-features li::before {
-            content: '✓';
+        .product-features li::before {
+            content: '\2713';
             color: var(--blue);
             font-weight: 700;
             flex-shrink: 0;
@@ -719,7 +664,6 @@
             border-radius: 8px;
             font-weight: 600;
             font-size: 0.95rem;
-            text-decoration: none;
             text-align: center;
             transition: all 0.2s;
             cursor: pointer;
@@ -831,6 +775,8 @@
             font-size: 1.25rem;
             color: var(--gray);
             transition: transform 0.2s;
+            flex-shrink: 0;
+            margin-left: 1rem;
         }
 
         .faq-item.open .faq-question::after { transform: rotate(45deg); }
@@ -891,6 +837,55 @@
             position: relative;
         }
 
+        /* ── REFERENCES ── */
+        .references {
+            background: var(--dark);
+            border-top: 1px solid var(--dark-border);
+            padding: 4rem 2rem;
+        }
+
+        .ref-toggle {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: none;
+            border: none;
+            color: var(--gray);
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 0;
+            transition: color 0.2s;
+        }
+
+        .ref-toggle:hover { color: var(--white); }
+
+        .ref-toggle::after {
+            content: '+';
+            font-size: 1.1rem;
+            transition: transform 0.2s;
+        }
+
+        .ref-toggle.open::after { transform: rotate(45deg); }
+
+        .ref-list {
+            margin-top: 1.5rem;
+            display: none;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+
+        .ref-list.open { display: flex; }
+
+        .ref-list li {
+            font-size: 0.75rem;
+            color: var(--gray);
+            line-height: 1.5;
+            list-style: decimal;
+            margin-left: 1.25rem;
+        }
+
         /* ── FOOTER ── */
         footer {
             border-top: 1px solid var(--dark-border);
@@ -921,52 +916,6 @@
         }
 
         .footer-links a:hover { color: var(--white); }
-
-        /* ── REFERENCES ── */
-        .references {
-            background: var(--dark);
-            border-top: 1px solid var(--dark-border);
-        }
-
-        .ref-list {
-            margin-top: 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 0.5rem;
-        }
-
-        .ref-list li {
-            font-size: 0.8rem;
-            color: var(--gray);
-            line-height: 1.5;
-            list-style: decimal;
-            margin-left: 1.25rem;
-        }
-
-        /* ── MARQUEE ── */
-        .marquee-bar {
-            background: var(--blue);
-            padding: 0.6rem 0;
-            overflow: hidden;
-            white-space: nowrap;
-        }
-
-        .marquee-content {
-            display: inline-block;
-            animation: marquee 30s linear infinite;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            color: white;
-        }
-
-        @keyframes marquee {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        .marquee-content span { margin: 0 2rem; }
 
         /* ── CART PANEL ── */
         .cart-overlay {
@@ -1051,7 +1000,6 @@
         }
 
         .cart-item:last-child { border-bottom: none; }
-
         .cart-item-info { flex: 1; }
 
         .cart-item-name {
@@ -1130,11 +1078,7 @@
         }
 
         .btn-checkout:hover { opacity: 0.9; }
-
-        .btn-checkout:disabled {
-            opacity: 0.3;
-            cursor: not-allowed;
-        }
+        .btn-checkout:disabled { opacity: 0.3; cursor: not-allowed; }
 
         /* ── CHECKOUT MODAL ── */
         .checkout-overlay {
@@ -1271,13 +1215,9 @@
         }
 
         .form-group input:focus,
-        .form-group select:focus {
-            border-color: var(--blue);
-        }
+        .form-group select:focus { border-color: var(--blue); }
 
-        .form-group input::placeholder {
-            color: var(--gray);
-        }
+        .form-group input::placeholder { color: var(--gray); }
 
         .form-divider {
             border: none;
@@ -1313,7 +1253,6 @@
             color: var(--gray);
         }
 
-        /* Order confirmation */
         .order-confirmation {
             text-align: center;
             padding: 3rem 2rem;
@@ -1347,7 +1286,7 @@
             margin: 0 auto;
         }
 
-        /* Toast notification */
+        /* Toast */
         .toast {
             position: fixed;
             bottom: 2rem;
@@ -1374,35 +1313,29 @@
 
         /* ── RESPONSIVE ── */
         @media (max-width: 1024px) {
-            .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+            .products-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+            .benefits-stats { grid-template-columns: repeat(2, 1fr); }
         }
 
         @media (max-width: 768px) {
             .hero-inner { grid-template-columns: 1fr; text-align: center; gap: 2rem; }
             .hero-sub { margin-left: auto; margin-right: auto; }
             .hero-ctas { justify-content: center; }
-            .hero-stats { justify-content: center; gap: 1.5rem; }
             .hero-image { order: -1; }
             .hero-image img { max-height: 320px; }
+            .hero-price { text-align: center; }
+            .hero-price-row { justify-content: center; }
 
-            .problem-grid,
-            .science-grid,
+            .benefits-stats { grid-template-columns: 1fr; }
+            .cost-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+            .solution-layout { grid-template-columns: 1fr; gap: 2.5rem; }
+            .solution-image { order: -1; }
+            .solution-image img { max-height: 300px; }
             .testimonials-grid { grid-template-columns: 1fr; }
-
-            .how-layout { grid-template-columns: 1fr; gap: 2.5rem; }
-            .how-image { order: -1; }
-            .how-image img { max-height: 300px; }
-
-            .features-layout { grid-template-columns: 1fr; gap: 2rem; }
-            .features-image { order: -1; }
-            .features-image img { max-height: 280px; }
-            .features-grid { grid-template-columns: 1fr; }
 
             .nav-links { display: none; }
             .mobile-menu-btn { display: block; }
-            .mobile-nav-group { display: flex; align-items: center; gap: 1rem; }
-
-            .hero-stats { flex-wrap: wrap; }
+            .mobile-nav-group { display: flex; }
 
             .footer-inner {
                 flex-direction: column;
@@ -1411,7 +1344,6 @@
             }
 
             .cart-panel { width: 100%; }
-
             .checkout-modal { margin: 1rem; }
             .checkout-body { padding: 1.5rem; }
             .form-row { grid-template-columns: 1fr; }
@@ -1420,9 +1352,8 @@
         }
 
         @media (max-width: 480px) {
-            .hero-stats { gap: 1rem; }
-            .hero-stat-value { font-size: 1.4rem; }
-            .science-stat { font-size: 2.5rem; }
+            .benefit-stat { font-size: 2.25rem; }
+            .cost-callout-big { font-size: 3rem; }
         }
     </style>
 </head>
@@ -1435,7 +1366,7 @@
         <ul class="nav-links">
             <li><a href="#science">Science</a></li>
             <li><a href="#how">How It Works</a></li>
-            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#shop">Shop</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li>
                 <button class="cart-btn" onclick="toggleCart()" aria-label="Shopping cart">
@@ -1443,7 +1374,7 @@
                     <span class="cart-count" id="cartCount">0</span>
                 </button>
             </li>
-            <li><a href="#pricing" class="nav-cta">Shop Now</a></li>
+            <li><a href="#shop" class="nav-cta">Shop Now</a></li>
         </ul>
         <div class="mobile-nav-group">
             <button class="cart-btn" onclick="toggleCart()" aria-label="Shopping cart">
@@ -1455,282 +1386,196 @@
     </div>
 </nav>
 
-<!-- MARQUEE -->
-<div class="marquee-bar" style="margin-top: 64px;">
-    <div class="marquee-content">
-        <span>SCIENCE-BACKED SCROTAL COOLING</span>
-        <span>///</span>
-        <span>PROTECT YOUR FERTILITY IN THE SAUNA</span>
-        <span>///</span>
-        <span>40% REDUCED ALL-CAUSE MORTALITY WITH SAUNA</span>
-        <span>///</span>
-        <span>FREE WORLDWIDE SHIPPING</span>
-        <span>///</span>
-        <span>SCIENCE-BACKED SCROTAL COOLING</span>
-        <span>///</span>
-        <span>PROTECT YOUR FERTILITY IN THE SAUNA</span>
-        <span>///</span>
-        <span>40% REDUCED ALL-CAUSE MORTALITY WITH SAUNA</span>
-        <span>///</span>
-        <span>FREE WORLDWIDE SHIPPING</span>
-    </div>
-</div>
-
 <!-- HERO -->
 <section class="hero">
     <div class="hero-inner">
         <div class="hero-text">
             <div class="hero-badge">Backed by peer-reviewed research</div>
             <h1>Sauna benefits.<br><span class="gradient">Without the fertility cost.</span></h1>
-            <p class="hero-sub">BOLSAC is a precision cooling brief that keeps your testicles at optimal temperature during sauna sessions. All the health benefits of heat therapy -- none of the reproductive damage.</p>
+            <p class="hero-sub">BOLSAC keeps your testicles cool during sauna sessions. All the health benefits of heat therapy -- none of the reproductive damage.</p>
             <div class="hero-ctas">
-                <a href="#pricing" class="btn-primary">Shop Now &rarr;</a>
-                <a href="#science" class="btn-secondary">See the Research</a>
+                <a href="#shop" class="btn-primary">Get the Complete Pack &rarr;</a>
+                <a href="#science" class="btn-secondary">See the Science</a>
             </div>
-            <div class="hero-stats">
-                <div>
-                    <div class="hero-stat-value">40%</div>
-                    <div class="hero-stat-label">Lower all-cause mortality<br>with 4-7 sauna sessions/wk</div>
+            <div class="hero-price">
+                <div class="hero-price-row">
+                    <span class="hero-price-amount">&euro;59</span>
+                    <span class="hero-price-label">Complete Pack</span>
                 </div>
-                <div>
-                    <div class="hero-stat-value">-72%</div>
-                    <div class="hero-stat-label">Sperm motility drop<br>from unprotected sauna</div>
-                </div>
-                <div>
-                    <div class="hero-stat-value">34&deg;C</div>
-                    <div class="hero-stat-label">Optimal testicular temp<br>BOLSAC maintains</div>
-                </div>
+                <p class="hero-price-includes">Sleeve + 3 Ice Packs &middot; Free shipping &middot; 30-day guarantee</p>
             </div>
         </div>
         <div class="hero-image">
-            <img src="images/icepack-in-sleeve.png" alt="BOLSAC ice pack being inserted into the cooling brief sleeve">
+            <img src="images/icepack-in-sleeve.png" alt="BOLSAC cooling sleeve with ice pack">
         </div>
     </div>
 </section>
 
-<!-- THE PROBLEM -->
-<section class="problem" id="problem">
+<!-- SAUNA BENEFITS -->
+<section class="benefits" id="science">
     <div class="section-inner">
-        <div class="section-label">The Dilemma</div>
-        <h2 class="section-title">Sauna is incredible for you. Except for one thing.</h2>
-        <p class="section-desc">Decades of Finnish research prove regular sauna use is one of the most powerful health interventions available. But the heat that saves your heart destroys your sperm.</p>
+        <div class="section-label">The Science</div>
+        <h2 class="section-title">Sauna is one of the most powerful health interventions known.</h2>
+        <p class="section-desc">20+ years of Finnish research on 2,315 men. The results are staggering.</p>
 
-        <div class="problem-grid">
-            <div class="problem-card good">
-                <div class="problem-card-header">
-                    <div class="problem-icon">+</div>
-                    <h3>Why Men Love Sauna (79-100&deg;C)</h3>
-                </div>
-                <ul>
-                    <li>40% reduction in all-cause mortality with 4-7 sessions/week (Laukkanen et al., JAMA Internal Medicine, 2015)</li>
-                    <li>50% reduced risk of fatal cardiovascular disease (KIHD study, 2,315 men over 20+ years)</li>
-                    <li>61% lower stroke risk with frequent use (Kunutsor et al., Neurology, 2018)</li>
-                    <li>66% reduced risk of dementia and Alzheimer's disease (Laukkanen et al., Age and Ageing, 2017)</li>
-                    <li>46% reduced hypertension risk (Zaccardi et al., American Journal of Hypertension, 2017)</li>
-                    <li>Significant antidepressant effect lasting up to 6 weeks from a single session (Janssen et al., JAMA Psychiatry, 2016)</li>
-                    <li>Boosted immune response: increased white blood cells, neutrophils, and lymphocytes (Pilch et al., 2013)</li>
-                    <li>Reduced inflammation markers (CRP, IL-6) and faster muscle recovery</li>
-                </ul>
-            </div>
-            <div class="problem-card bad">
-                <div class="problem-card-header">
-                    <div class="problem-icon">!</div>
-                    <h3>What It Does to Your Fertility</h3>
-                </div>
-                <ul>
-                    <li>Significant impairment of sperm count and motility (P&lt;0.001) after just 3 months of 2x/week sauna (Garolla et al., Human Reproduction, 2013)</li>
-                    <li>Mitochondrial function in sperm drops from 76.8% to 54.0%</li>
-                    <li>Sperm velocity, motility, and morphology all significantly reduced (Saikhun et al., Int. Journal of Andrology, 1998)</li>
-                    <li>A 1&deg;C scrotal temperature increase causes ~14% drop in spermatogenesis</li>
-                    <li>Testes exist outside the body for a reason: sperm production requires 33-35&deg;C -- your sauna is running at 80-100&deg;C</li>
-                    <li>Damage to chromatin condensation and histone-protamine substitution -- the building blocks of healthy DNA</li>
-                    <li>Full recovery takes 3-6 months after stopping sauna (the full spermatogenesis cycle)</li>
-                    <li>Sex hormones stay normal -- the damage is directly to the sperm production process itself</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- SCIENCE -->
-<section id="science">
-    <div class="section-inner">
-        <div class="section-label">The Research</div>
-        <h2 class="section-title">The numbers are clear. So is the solution.</h2>
-        <p class="section-desc">Scrotal cooling has been studied as a direct countermeasure to heat-induced fertility damage. BOLSAC brings this science to the sauna.</p>
-
-        <div class="science-grid">
-            <div class="science-card">
-                <div class="science-stat green">40%</div>
+        <div class="benefits-stats">
+            <div class="benefit-card">
+                <div class="benefit-stat">40%</div>
                 <h4>Lower All-Cause Mortality</h4>
-                <p>4-7 sauna sessions/week vs. 1/week over 20+ years</p>
-                <div class="science-source">Laukkanen et al., JAMA Internal Medicine, 2015 (n=2,315)</div>
+                <p>4-7 sessions/week vs. 1/week</p>
             </div>
-            <div class="science-card">
-                <div class="science-stat red">-23%</div>
-                <h4>Sperm Mitochondrial Crash</h4>
-                <p>Mitochondrial function dropped from 76.8% to 54.0% after 3 months</p>
-                <div class="science-source">Garolla et al., Human Reproduction, 2013</div>
+            <div class="benefit-card">
+                <div class="benefit-stat">50%</div>
+                <h4>Less Fatal Heart Disease</h4>
+                <p>KIHD study, 20+ year follow-up</p>
             </div>
-            <div class="science-card">
-                <div class="science-stat ice">+1&deg;C = -14%</div>
-                <h4>Temperature Sensitivity</h4>
-                <p>Each 1&deg;C rise in scrotal temperature cuts spermatogenesis by ~14%</p>
-                <div class="science-source">Reproductive BioMedicine Online, 2014</div>
-            </div>
-            <div class="science-card">
-                <div class="science-stat green">66%</div>
+            <div class="benefit-card">
+                <div class="benefit-stat">66%</div>
                 <h4>Lower Dementia Risk</h4>
-                <p>Frequent sauna use vs. once/week over 20+ year follow-up</p>
-                <div class="science-source">Laukkanen et al., Age and Ageing, 2017 (n=2,315)</div>
+                <p>Frequent vs. occasional sauna use</p>
             </div>
-            <div class="science-card">
-                <div class="science-stat orange">3-6 mo</div>
-                <h4>Recovery Without Cooling</h4>
-                <p>Full spermatogenesis cycle to normalize after stopping sauna</p>
-                <div class="science-source">Garolla et al., Human Reproduction, 2013</div>
-            </div>
-            <div class="science-card">
-                <div class="science-stat blue">P&lt;0.0001</div>
-                <h4>Scrotal Cooling Works</h4>
-                <p>Significant increase in sperm count, motility, and morphology</p>
-                <div class="science-source">Jung et al., Reproduction, 2001 (12-week trial)</div>
+            <div class="benefit-card">
+                <div class="benefit-stat">61%</div>
+                <h4>Reduced Stroke Risk</h4>
+                <p>Kunutsor et al., Neurology 2018</p>
             </div>
         </div>
     </div>
 </section>
 
-<!-- HOW IT WORKS -->
-<section class="how" id="how">
+<!-- THE HIDDEN COST -->
+<section id="cost">
     <div class="section-inner">
-        <div class="section-label">How It Works</div>
-        <h2 class="section-title">Three steps. Zero compromise.</h2>
-        <p class="section-desc">Engineered for the modern sauna enthusiast who refuses to choose between health optimization and fertility.</p>
+        <div class="section-label">The Hidden Cost</div>
+        <h2 class="section-title">But there's a problem nobody talks about.</h2>
+        <p class="section-desc">Your testes exist outside your body for a reason: sperm production requires 34&deg;C. Your sauna runs at 80-100&deg;C.</p>
 
-        <div class="how-layout">
-            <div class="how-steps">
-                <div class="how-step">
-                    <div class="step-number-circle">01</div>
-                    <div class="how-step-content">
-                        <h3>Freeze the CryoPack</h3>
-                        <p>Pop the BOLSAC CryoPack in your freezer for 2+ hours. Medical-grade gel maintains consistent cooling throughout your entire session.</p>
+        <div class="cost-layout">
+            <div class="cost-stats">
+                <div class="cost-stat">
+                    <div class="cost-stat-number">-14%</div>
+                    <div>
+                        <h4>Per degree Celsius</h4>
+                        <p>Each 1&deg;C rise in scrotal temperature cuts sperm production by ~14%</p>
                     </div>
                 </div>
-                <div class="how-step">
-                    <div class="step-number-circle">02</div>
-                    <div class="how-step-content">
-                        <h3>Slide &amp; Secure</h3>
-                        <p>Slip the CryoPack into the integrated mesh sleeve. Drawstring waist and athletic cut ensure a locked-in, comfortable fit.</p>
+                <div class="cost-stat">
+                    <div class="cost-stat-number">P&lt;0.001</div>
+                    <div>
+                        <h4>Statistically devastating</h4>
+                        <p>Just 2x/week sauna for 3 months significantly impairs count, motility, and mitochondrial function</p>
                     </div>
                 </div>
-                <div class="how-step">
-                    <div class="step-number-circle">03</div>
-                    <div class="how-step-content">
+                <div class="cost-stat">
+                    <div class="cost-stat-number">3-6 mo</div>
+                    <div>
+                        <h4>Recovery time</h4>
+                        <p>A full spermatogenesis cycle to normalize after stopping sauna entirely</p>
+                    </div>
+                </div>
+            </div>
+            <div class="cost-callout">
+                <div class="cost-callout-big">72%</div>
+                <h3>Motility Reduction</h3>
+                <p>Sperm motility drops dramatically from regular unprotected sauna use</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- THE SOLUTION -->
+<section class="solution" id="how">
+    <div class="section-inner">
+        <div class="section-label">The Solution</div>
+        <h2 class="section-title">Targeted cooling. Zero compromise.</h2>
+        <p class="section-desc">Scrotal cooling is a proven countermeasure to heat-induced fertility damage (Jung et al., P&lt;0.0001). BOLSAC brings it to the sauna.</p>
+
+        <div class="solution-layout">
+            <div class="solution-steps">
+                <div class="solution-step">
+                    <div class="step-num">01</div>
+                    <div class="solution-step-content">
+                        <h3>Freeze the Ice Pack</h3>
+                        <p>2+ hours in the freezer. Medical-grade gel maintains consistent cooling throughout your entire session.</p>
+                    </div>
+                </div>
+                <div class="solution-step">
+                    <div class="step-num">02</div>
+                    <div class="solution-step-content">
+                        <h3>Slide Into the Sleeve</h3>
+                        <p>Insert the ice pack into the mesh-lined cooling sleeve. Drawstring waist, athletic cut, locked-in fit.</p>
+                    </div>
+                </div>
+                <div class="solution-step">
+                    <div class="step-num">03</div>
+                    <div class="solution-step-content">
                         <h3>Sauna as Usual</h3>
-                        <p>Hit the sauna with confidence. BOLSAC maintains ~34&deg;C scrotal temperature while your body reaps every benefit of 80-100&deg;C heat.</p>
+                        <p>BOLSAC maintains ~34&deg;C scrotal temperature while your body soaks in every benefit of 80-100&deg;C heat.</p>
                     </div>
                 </div>
             </div>
-            <div class="how-image">
-                <img src="images/jockstrap-dark.png" alt="BOLSAC cooling brief product shot">
+            <div class="solution-image">
+                <img src="images/icepack-single.png" alt="BOLSAC ice pack">
             </div>
         </div>
     </div>
 </section>
 
-<!-- FEATURES -->
-<section id="features">
-    <div class="section-inner">
-        <div class="section-label">Product Details</div>
-        <h2 class="section-title">Engineered for heat. Built for men.</h2>
-
-        <div class="features-layout">
-            <div class="features-image">
-                <img src="images/icepack-single.png" alt="BOLSAC CryoPack ice pack">
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <span class="feature-icon">&#10052;</span>
-                    <h3>CryoPack Cooling</h3>
-                    <p>Medical-grade gel maintains consistent cooling for 20+ minutes -- the full optimal sauna session. Non-toxic, reusable, body-contoured.</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon">&#9881;</span>
-                    <h3>Mesh Sleeve</h3>
-                    <p>Zippered pocket holds the CryoPack securely. Breathable mesh prevents ice burn while maximizing thermal transfer.</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon">&#9889;</span>
-                    <h3>Quick-Dry Fabric</h3>
-                    <p>Heat-resistant, moisture-wicking shell with drawstring waistband. Built for sauna conditions without degrading.</p>
-                </div>
-                <div class="feature-card">
-                    <span class="feature-icon">&#128736;</span>
-                    <h3>Stealth Design</h3>
-                    <p>Minimal matte black profile. Slim, discreet construction that doesn't look out of place.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- PRICING -->
-<section class="pricing" id="pricing">
+<!-- PRODUCTS -->
+<section class="products" id="shop">
     <div class="section-inner">
         <div class="section-label">Shop</div>
         <h2 class="section-title">Choose your setup.</h2>
-        <p class="section-desc">Every order includes free shipping. 30-day money-back guarantee, no questions asked.</p>
+        <p class="section-desc">Free shipping worldwide. 30-day money-back guarantee.</p>
 
-        <div class="pricing-grid">
-            <div class="price-card">
-                <div class="price-card-image">
-                    <img src="images/icepack-single.png" alt="CryoPack ice pack">
+        <div class="products-grid">
+            <div class="product-card featured">
+                <div class="product-card-image">
+                    <img src="images/icepack-in-sleeve.png" alt="BOLSAC Complete Pack">
                 </div>
-                <h3>CryoPack Refill</h3>
-                <p class="subtitle">Ice pack only</p>
-                <div class="price"><span class="currency">&euro;</span>14</div>
-                <p class="price-note">per pack</p>
-                <ul class="price-features">
-                    <li>Medical-grade cooling gel</li>
-                    <li>20+ min sustained cooling</li>
-                    <li>Reusable 200+ freeze cycles</li>
-                    <li>Contoured ergonomic shape</li>
-                </ul>
-                <button class="btn-buy btn-buy-outline" onclick="addToCart('cryopack')">Add to Cart</button>
-            </div>
-            <div class="price-card featured">
-                <div class="price-card-image">
-                    <img src="images/jockstrap-transparent.png" alt="BOLSAC Starter Kit">
-                </div>
-                <h3>BOLSAC Starter Kit</h3>
-                <p class="subtitle">Brief + 2 CryoPacks</p>
-                <div class="price"><span class="currency">&euro;</span>59</div>
+                <h3>Complete Pack</h3>
+                <p class="subtitle">Sleeve + 3 Ice Packs</p>
+                <div class="product-price"><span class="currency">&euro;</span>59</div>
                 <p class="price-note">everything you need</p>
-                <ul class="price-features">
-                    <li>1x BOLSAC Cooling Brief</li>
-                    <li>2x CryoPack Ice Packs</li>
-                    <li>Always have one freezing</li>
-                    <li>Free shipping worldwide</li>
-                    <li>30-day money-back guarantee</li>
+                <ul class="product-features">
+                    <li>1x Cooling Sleeve</li>
+                    <li>3x Ice Packs</li>
+                    <li>Always have packs freezing</li>
+                    <li>Free shipping</li>
                 </ul>
-                <button class="btn-buy btn-buy-primary" onclick="addToCart('starter')">Add to Cart</button>
+                <button class="btn-buy btn-buy-primary" onclick="addToCart('complete')">Add to Cart</button>
             </div>
-            <div class="price-card">
-                <div class="price-card-image">
-                    <img src="images/icepack-triple.png" alt="BOLSAC Pro Bundle">
+            <div class="product-card">
+                <div class="product-card-image">
+                    <img src="images/jockstrap-dark.png" alt="BOLSAC Sleeve">
                 </div>
-                <h3>BOLSAC Pro Bundle</h3>
-                <p class="subtitle">2 Briefs + 4 CryoPacks</p>
-                <div class="price"><span class="currency">&euro;</span>99</div>
-                <p class="price-note">save &euro;33</p>
-                <ul class="price-features">
-                    <li>2x BOLSAC Cooling Brief</li>
-                    <li>4x CryoPack Ice Packs</li>
-                    <li>One to wash, one to wear</li>
-                    <li>Free shipping worldwide</li>
-                    <li>30-day money-back guarantee</li>
+                <h3>The Sleeve</h3>
+                <p class="subtitle">Cooling sleeve only</p>
+                <div class="product-price"><span class="currency">&euro;</span>29</div>
+                <p class="price-note">no ice packs included</p>
+                <ul class="product-features">
+                    <li>1x Cooling Sleeve</li>
+                    <li>Quick-dry fabric</li>
+                    <li>Drawstring waist</li>
+                    <li>Free shipping</li>
                 </ul>
-                <button class="btn-buy btn-buy-outline" onclick="addToCart('pro')">Add to Cart</button>
+                <button class="btn-buy btn-buy-outline" onclick="addToCart('sleeve')">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <div class="product-card-image">
+                    <img src="images/icepack-triple.png" alt="3 Ice Packs">
+                </div>
+                <h3>3 Ice Packs</h3>
+                <p class="subtitle">Replacement ice packs</p>
+                <div class="product-price"><span class="currency">&euro;</span>24</div>
+                <p class="price-note">per set of 3</p>
+                <ul class="product-features">
+                    <li>3x Ice Packs</li>
+                    <li>Medical-grade gel</li>
+                    <li>20+ min cooling each</li>
+                    <li>Free shipping</li>
+                </ul>
+                <button class="btn-buy btn-buy-outline" onclick="addToCart('icepacks')">Add to Cart</button>
             </div>
         </div>
     </div>
@@ -1740,12 +1585,12 @@
 <section id="testimonials">
     <div class="section-inner">
         <div class="section-label">Reviews</div>
-        <h2 class="section-title">What the sauna bros are saying.</h2>
+        <h2 class="section-title">What sauna regulars are saying.</h2>
 
         <div class="testimonials-grid">
             <div class="testimonial">
                 <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p>"I sauna 5x a week and my wife and I are trying to conceive. My urologist literally told me to stop. BOLSAC let me keep my sauna habit without destroying my count. Latest SA came back normal."</p>
+                <p>"My urologist told me to quit sauna while trying to conceive. BOLSAC let me keep my habit. Latest SA came back normal."</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">MK</div>
                     <div>
@@ -1756,7 +1601,7 @@
             </div>
             <div class="testimonial">
                 <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p>"Honestly thought this was a joke product when my gym buddy told me about it. Three months in -- it's the most underrated piece of gear I own. The CryoPacks last the whole session."</p>
+                <p>"Thought it was a joke product. Three months in -- most underrated piece of gear I own. Ice packs last the whole session."</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">JR</div>
                     <div>
@@ -1767,7 +1612,7 @@
             </div>
             <div class="testimonial">
                 <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-                <p>"After reading the Laukkanen studies I was all-in on daily sauna. Then I read Garolla's paper and panicked. BOLSAC is the obvious answer. Great fit, actually comfortable, does what it says."</p>
+                <p>"Read the Laukkanen studies, went all-in on daily sauna. Then read Garolla's paper and panicked. BOLSAC is the obvious answer."</p>
                 <div class="testimonial-author">
                     <div class="testimonial-avatar">DT</div>
                     <div>
@@ -1784,49 +1629,37 @@
 <section id="faq">
     <div class="section-inner">
         <div class="section-label">FAQ</div>
-        <h2 class="section-title" style="text-align:center;">Questions? Answered.</h2>
+        <h2 class="section-title" style="text-align:center;">Common questions.</h2>
 
         <div class="faq-list">
             <div class="faq-item">
-                <button class="faq-question">Does sauna really hurt fertility?</button>
+                <button class="faq-question">Does sauna really damage fertility?</button>
                 <div class="faq-answer">
-                    <p>Yes. Multiple peer-reviewed studies confirm it. Garolla et al. (2013) showed that just 2 sauna sessions per week at 80-90&deg;C for 3 months caused significant impairment of sperm count, motility, and mitochondrial function (P&lt;0.001). Your testes exist outside your body because spermatogenesis requires ~34&deg;C. A sauna at 80-100&deg;C overwhelms your body's natural cooling mechanisms.</p>
+                    <p>Yes. Garolla et al. (2013) showed that just 2 sauna sessions per week for 3 months caused significant impairment of sperm count, motility, and mitochondrial function (P&lt;0.001). Your testes need ~34&deg;C; a sauna runs at 80-100&deg;C.</p>
                 </div>
             </div>
             <div class="faq-item">
-                <button class="faq-question">How long does the CryoPack stay cold?</button>
+                <button class="faq-question">How long do the ice packs stay cold?</button>
                 <div class="faq-answer">
-                    <p>The CryoPack maintains effective cooling for 20-25 minutes in sauna conditions (80-100&deg;C), which covers the optimal sauna session duration backed by research. The Starter Kit includes 2 CryoPacks so you always have a backup freezing.</p>
+                    <p>20-25 minutes in sauna conditions (80-100&deg;C), which covers the optimal session duration backed by research. The Complete Pack includes 3 ice packs so you always have backups freezing.</p>
                 </div>
             </div>
             <div class="faq-item">
-                <button class="faq-question">Is it comfortable to wear in the sauna?</button>
+                <button class="faq-question">Is it comfortable?</button>
                 <div class="faq-answer">
-                    <p>Yes. The brief uses athletic quick-dry fabric with a drawstring waist. The mesh sleeve separates the CryoPack from direct skin contact, providing comfortable cooling without ice burn. Most users report forgetting they're wearing it after the first few minutes.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">Is the fertility damage from sauna reversible?</button>
-                <div class="faq-answer">
-                    <p>Yes, but it takes time. Garolla et al. found that all sperm parameters returned to normal within 6 months of stopping sauna use. That's because the full spermatogenesis cycle is ~74 days plus maturation time. BOLSAC lets you skip the 6-month recovery by preventing the damage in the first place.</p>
+                    <p>Yes. Athletic quick-dry fabric with a drawstring waist. The mesh sleeve prevents direct ice contact while maximizing cooling. Most users forget they're wearing it after the first few minutes.</p>
                 </div>
             </div>
             <div class="faq-item">
                 <button class="faq-question">Does scrotal cooling actually work?</button>
                 <div class="faq-answer">
-                    <p>Yes. Jung et al. (2001) published in the journal Reproduction showed that scrotal cooling significantly increased sperm concentration (P&lt;0.0001), total sperm output, motility, and morphology in men with heat-related fertility issues. The key is maintaining scrotal temperature near the biological optimum of ~34&deg;C.</p>
+                    <p>Yes. Jung et al. (2001) published in Reproduction showed scrotal cooling significantly increased sperm concentration (P&lt;0.0001), motility, and morphology. The key is maintaining scrotal temperature near ~34&deg;C.</p>
                 </div>
             </div>
             <div class="faq-item">
-                <button class="faq-question">What sizes do you offer?</button>
+                <button class="faq-question">What sizes are available?</button>
                 <div class="faq-answer">
-                    <p>BOLSAC comes in S, M, L, and XL. The drawstring waist provides additional adjustability within each size. Check our size guide at checkout for the best fit.</p>
-                </div>
-            </div>
-            <div class="faq-item">
-                <button class="faq-question">Can I wash the brief?</button>
-                <div class="faq-answer">
-                    <p>Yes. Remove the CryoPack and machine wash cold on a gentle cycle. Hang dry recommended. The fabric is designed to withstand repeated sauna exposure and washing without degrading.</p>
+                    <p>S, M, L, and XL. The drawstring waist provides additional adjustability. Select your size at checkout.</p>
                 </div>
             </div>
         </div>
@@ -1836,9 +1669,8 @@
 <!-- REFERENCES -->
 <section class="references" id="references">
     <div class="section-inner">
-        <div class="section-label">References</div>
-        <h2 class="section-title">Peer-reviewed sources.</h2>
-        <ol class="ref-list">
+        <button class="ref-toggle" id="refToggle">Peer-reviewed references (13 studies)</button>
+        <ol class="ref-list" id="refList">
             <li>Laukkanen T, Khan H, Zaccardi F, Laukkanen JA. Association between sauna bathing and fatal cardiovascular and all-cause mortality events. <em>JAMA Internal Medicine</em>. 2015;175(4):542-548.</li>
             <li>Laukkanen T, Kunutsor SK, Khan H, et al. Sauna bathing is associated with reduced cardiovascular mortality and improves risk prediction in men and women. <em>BMC Medicine</em>. 2018;16:219.</li>
             <li>Kunutsor SK, Khan H, Zaccardi F, et al. Sauna bathing reduces the risk of stroke in Finnish men and women. <em>Neurology</em>. 2018;90(22):e1937-e1944.</li>
@@ -1859,8 +1691,8 @@
 <!-- FINAL CTA -->
 <section class="final-cta">
     <h2>Stop choosing between<br>health and fertility.</h2>
-    <p>Join thousands of men who sauna smarter. Science-backed protection for what matters most.</p>
-    <a href="#pricing" class="btn-primary" style="position:relative;">Get Your BOLSAC &rarr;</a>
+    <p>Science-backed protection. Engineered for the sauna.</p>
+    <a href="#shop" class="btn-primary" style="position:relative;">Get Your BOLSAC &rarr;</a>
 </section>
 
 <!-- FOOTER -->
@@ -1878,10 +1710,8 @@
     </div>
 </footer>
 
-<!-- CART OVERLAY -->
+<!-- CART -->
 <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
-
-<!-- CART PANEL -->
 <div class="cart-panel" id="cartPanel">
     <div class="cart-header">
         <h3>Your Cart</h3>
@@ -1975,10 +1805,10 @@
 
                 <hr class="form-divider">
 
-                <div class="form-section-title">Size</div>
+                <div class="form-section-title" id="sizeSection">Size</div>
                 <div class="form-row full">
                     <div class="form-group">
-                        <label for="size">Brief Size</label>
+                        <label for="size">Sleeve Size</label>
                         <select id="size">
                             <option value="na">N/A (Ice packs only)</option>
                             <option value="S">S</option>
@@ -2002,14 +1832,14 @@
 <script>
     // ── PRODUCTS ──
     const PRODUCTS = {
-        cryopack: { name: 'CryoPack Refill', price: 14, hasBrief: false },
-        starter: { name: 'BOLSAC Starter Kit', price: 59, hasBrief: true },
-        pro: { name: 'BOLSAC Pro Bundle', price: 99, hasBrief: true }
+        complete: { name: 'Complete Pack', price: 59, hasSleeve: true },
+        sleeve: { name: 'The Sleeve', price: 29, hasSleeve: true },
+        icepacks: { name: '3 Ice Packs', price: 24, hasSleeve: false }
     };
 
     let cart = [];
 
-    // ── CART FUNCTIONS ──
+    // ── CART ──
     function addToCart(productId) {
         const existing = cart.find(item => item.id === productId);
         if (existing) {
@@ -2042,8 +1872,7 @@
 
     function updateCart() {
         const count = getTotalItems();
-        const countEls = document.querySelectorAll('.cart-count');
-        countEls.forEach(el => {
+        document.querySelectorAll('.cart-count').forEach(el => {
             el.textContent = count;
             el.classList.toggle('visible', count > 0);
         });
@@ -2115,14 +1944,10 @@
         html += `<div class="checkout-summary-total"><span>Total</span><span>\u20AC${getTotal()}</span></div>`;
         summaryEl.innerHTML = html;
 
-        // Show or hide size selector based on cart contents
-        const hasBrief = cart.some(item => PRODUCTS[item.id].hasBrief);
+        const hasSleeve = cart.some(item => PRODUCTS[item.id].hasSleeve);
         const sizeSelect = document.getElementById('size');
-        if (!hasBrief) {
-            sizeSelect.value = 'na';
-        }
+        if (!hasSleeve) sizeSelect.value = 'na';
 
-        // Reset to form view
         document.getElementById('checkoutForm').style.display = '';
         document.getElementById('checkoutSummary').style.display = '';
 
@@ -2132,8 +1957,7 @@
     }
 
     function closeCheckout() {
-        const overlay = document.getElementById('checkoutOverlay');
-        overlay.classList.remove('open');
+        document.getElementById('checkoutOverlay').classList.remove('open');
         document.body.style.overflow = '';
     }
 
@@ -2144,14 +1968,12 @@
             <div class="order-confirmation">
                 <div class="check-circle">&#10003;</div>
                 <h3>Order Confirmed!</h3>
-                <p>Thank you for your order. We'll send a confirmation email to <strong>${document.getElementById('email').value}</strong> shortly.</p>
+                <p>We'll send a confirmation to <strong>${document.getElementById('email').value}</strong> shortly.</p>
             </div>
         `;
         cart = [];
         updateCart();
-        setTimeout(() => {
-            closeCheckout();
-        }, 4000);
+        setTimeout(() => closeCheckout(), 4000);
     }
 
     // ── TOAST ──
@@ -2169,6 +1991,12 @@
         });
     });
 
+    // ── REFERENCES TOGGLE ──
+    document.getElementById('refToggle').addEventListener('click', function() {
+        this.classList.toggle('open');
+        document.getElementById('refList').classList.toggle('open');
+    });
+
     // ── SCROLL REVEAL ──
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -2179,7 +2007,7 @@
         });
     }, { threshold: 0.1 });
 
-    document.querySelectorAll('.science-card, .feature-card, .how-step, .price-card, .testimonial, .problem-card').forEach(el => {
+    document.querySelectorAll('.benefit-card, .cost-stat, .cost-callout, .solution-step, .product-card, .testimonial').forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(20px)';
         el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
